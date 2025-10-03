@@ -18,7 +18,7 @@ module.exports.createCategory = async (req, res) => {
     if (category) {
       return res.status(409).json({
         success: false,
-        message: "Category already exists",
+        error: "Category already exists",
       });
     }
 
